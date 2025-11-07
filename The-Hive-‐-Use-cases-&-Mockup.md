@@ -26,6 +26,9 @@ On the other hand Lisa receives the offer and they have chat on the Hive.
 <img width="1326" height="224" alt="{C50F8545-39F9-48B1-9E0C-54D2A17F3124}" src="https://github.com/user-attachments/assets/5cacc6da-9828-4a66-aa52-2acf296d1022" />
 
 Then they negotiate and have an handshake, they meet up for the English practice!
+
+<img width="454" height="532" alt="{F5394D29-79A5-4FA6-8930-4397F1640348}" src="https://github.com/user-attachments/assets/80bffba9-a99e-49b9-9dcc-c46a8a87482d" />
+
 After all, both can see their balance on the TimeBank page!
 
 <img width="1204" height="768" alt="{1EB6114F-4582-4BDC-855D-3FD7C6D8C90D}" src="https://github.com/user-attachments/assets/0c9ccdb4-4c82-40aa-8e42-2d00ada0b110" />
