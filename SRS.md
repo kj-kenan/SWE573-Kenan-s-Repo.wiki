@@ -12,19 +12,19 @@ No commercial payments or ads. Focus: reciprocity, safety, and accessibility.
 
 1.3 Definitions, Acronyms, Abbreviations
 
-Provider / Seeker: Roles in an exchange (a user may be both)
+* Provider / Seeker: Roles in an exchange (a user may be both)
 
-Offer / Request: Listings to give or receive help
+* Offer / Request: Listings to give or receive help
 
-Handshake: Mutual acceptance forming a planned exchange
+* Handshake: Mutual acceptance forming a planned exchange
 
-TimeBank (beellars): 1 hour service = 1 credit
+* TimeBank (beellars): 1 hour service = 1 credit
 
-Service Map: Map view of Offers/Requests with privacy controls
+* Service Map: Map view of Offers/Requests with privacy controls
 
-The Commons: Community forum outside individual listings
+* The Commons: Community forum outside individual listings
 
-Badge: Profile recognition for milestones
+* Badge: Profile recognition for milestones
 
 1.4 References
 
