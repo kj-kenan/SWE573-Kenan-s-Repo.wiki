@@ -30,10 +30,14 @@ Almost all of the demos were boring — including mine. Smarty alert: I was hopi
 - Inevitable use of AI: due to my knowledge, I had to use it more than I should have.
 -Lots of backend problems occurred after deployment
 -Time management
+
 4.2 What Went Well
+
 - I have match the demo requirements: dockerized, deployed and “some” features are working
 - I learned lots of things
+
 4.3 What I Would Do Differently
+
 - Create SRS earlier
 - Ask more questions
 - Start doing things earlier
